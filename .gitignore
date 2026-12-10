@@ -1,7 +1,41 @@
+# Rust build output
 /target
-.DS_Store
+
+# UI dependencies and build output
 /ui/node_modules
 /ui/dist
+/ui/coverage
 /ui/test-results
 /ui/playwright-report
+/ui/blob-report
+/ui/playwright/.cache
+
+# Tauri generated schemas (rebuilt by `tauri dev` / `tauri build`)
 /crates/app/gen
+
+# Python (docs/brand/build.py)
+__pycache__/
+*.py[cod]
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+client_secret*.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local AI agent settings and scratch files
+.claude/settings.local.json
+.superpowers/
+docs/superpowers/
