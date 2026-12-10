@@ -56,6 +56,7 @@ Tests:
 ```sh
 cargo test --workspace
 npm --prefix ui test
+npx --prefix ui playwright install chromium webkit  # once, before the first e2e run
 npm --prefix ui run build && npm --prefix ui run e2e
 ```
 

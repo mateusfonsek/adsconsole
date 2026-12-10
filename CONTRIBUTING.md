@@ -26,6 +26,7 @@ UI (from `ui/`; lint must have no warnings):
 npm run lint
 npm run typecheck
 npm test
+npx playwright install chromium webkit  # once, before the first e2e run
 npm run e2e
 ```
 
